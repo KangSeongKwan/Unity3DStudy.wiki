@@ -7,7 +7,18 @@
 - Center : Capsule 충돌 범위의 중심점
 - Radius : Capsule 충돌 범위의 반지름(x, z)
 - Height : Capsule 충돌 범위의 높이(y)  
+- 중요한 것은 캐릭터 컨트롤러는 충돌 처리만 해주지, 중력에 관한 처리는 해주지 않음
 
 # 3D Player
 - Mesh Renderer를 통해 색상과 이미지를 설정해야함
 ![image](https://user-images.githubusercontent.com/99636945/204229922-083d0d45-0547-47b5-8ee7-485265a1c533.png)
+
+# Script
+### Movement3D script
+![image](https://user-images.githubusercontent.com/99636945/204231743-3f240b5e-8d9b-4c5b-99b3-8ef45c0c48ad.png)
+### PlayerController script
+![image](https://user-images.githubusercontent.com/99636945/204232640-3e99e5c4-0ef2-41c6-9887-a30476761b43.png)
+- GetAxisRaw에 Horizontal, Vertical 값을 넣어 수평 수직 이동을 통제할 수 있음
+
+
+
