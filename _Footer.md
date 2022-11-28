@@ -20,5 +20,7 @@
 ![image](https://user-images.githubusercontent.com/99636945/204232640-3e99e5c4-0ef2-41c6-9887-a30476761b43.png)
 - GetAxisRaw에 Horizontal, Vertical 값을 넣어 수평 수직 이동을 통제할 수 있음
 
+# Jump의 원리
+![image](https://user-images.githubusercontent.com/99636945/204234040-eb771253-dd07-4502-8d35-1427604bd8ac.png)
 
 
