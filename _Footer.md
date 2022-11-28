@@ -17,8 +17,13 @@
 ### Movement3D script
 ![image](https://user-images.githubusercontent.com/99636945/204231743-3f240b5e-8d9b-4c5b-99b3-8ef45c0c48ad.png)
 ### PlayerController script
+- GetAxisRaw에 Horizontal, Vertical 값을 넣어 키보드를 활용한 수평 수직 이동을 통제할 수 있음
 ![image](https://user-images.githubusercontent.com/99636945/204232640-3e99e5c4-0ef2-41c6-9887-a30476761b43.png)
-- GetAxisRaw에 Horizontal, Vertical 값을 넣어 수평 수직 이동을 통제할 수 있음
+- GetAxis에 Mouse X, Mouse Y값을 넣어 마우스를 활용한 수평 수직 이동을 통제할 수 있음
+![image](https://user-images.githubusercontent.com/99636945/204237248-99f70e6b-a05a-48d4-9044-06472d17ce27.png)
+![image](https://user-images.githubusercontent.com/99636945/204237294-41655d0b-1b83-4ae0-8463-f5469575cb5f.png)
+
+
 
 # Jump의 원리
 ![image](https://user-images.githubusercontent.com/99636945/204234040-eb771253-dd07-4502-8d35-1427604bd8ac.png)
