@@ -1,6 +1,6 @@
 # CharacterController
 - 3차원 게임에서 사람 형태의 캐릭터 움직임과 관련된 제어를 위해 사용
-- 캡슐 형태의 충돌 범위가 포함되어 있음
+- 캡슐 형태의 충돌 범위가 포함되어 있음  
 ![image](https://user-images.githubusercontent.com/99636945/204213355-bc35b208-1731-4bfc-8622-4285170f0768.png)
 - Slope Limit : 올라갈 수 있는 경사 한계 각
 - Step Offset : 설정값보다 낮은 높이의 계단(그 외 오브젝트)를 오를 수 있다.
@@ -22,12 +22,12 @@
 
 
 ### PlayerController script
-- GetAxisRaw에 Horizontal, Vertical 값을 넣어 키보드를 활용한 수평 수직 이동을 통제할 수 있음
+- GetAxisRaw에 Horizontal, Vertical 값을 넣어 키보드를 활용한 수평 수직 이동을 통제할 수 있음  
 ![image](https://user-images.githubusercontent.com/99636945/204232640-3e99e5c4-0ef2-41c6-9887-a30476761b43.png)  
 - GetAxis에 Mouse X, Mouse Y값을 넣어 마우스를 활용한 수평 수직 이동을 통제할 수 있음  
 ![image](https://user-images.githubusercontent.com/99636945/204237248-99f70e6b-a05a-48d4-9044-06472d17ce27.png)  
 ![image](https://user-images.githubusercontent.com/99636945/204237294-41655d0b-1b83-4ae0-8463-f5469575cb5f.png)  
-- 또한 점프키를 통해 y축 방향으로 캐릭터가 점프할 수 있도록 구현되었다.
+- 또한 점프키를 통해 y축 방향으로 캐릭터가 점프할 수 있도록 구현되었다.  
 ![image](https://user-images.githubusercontent.com/99636945/204422592-7713c7ac-558d-48f5-934b-3abe75942e71.png)
 
 ### CameraController script
@@ -45,7 +45,7 @@
 - 한 고리가 안쪽 고리의 회전에 영향을 주고 안쪽 고리는 여러 방향으로 회전하는데, 그 이유는 고리가 종속 관계를 형성하기 때문이다.
 - 이때문에 의도치 않게 두 개 이상의 고리가 겹치면 한 축의 회전각이 소실되는데, 이것을 짐벌락이라고 한다.  
 ![gimbal_lock](https://user-images.githubusercontent.com/99636945/204421935-067b33cf-859a-44c7-9e12-0ab6ce1d3df3.gif)
-- 이를 유니티에서 적용시키면 다음과 같은 짐벌락 현상이 일어난다.
+- 이를 유니티에서 적용시키면 다음과 같은 짐벌락 현상이 일어난다.  
 ![image](https://user-images.githubusercontent.com/99636945/204422874-15fdb5ed-db0f-46ec-822f-299b6c629e67.png)
 
 # Jump의 원리
