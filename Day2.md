@@ -37,3 +37,20 @@
 # RayCast
 ![image](https://user-images.githubusercontent.com/99636945/204990023-0cc13d96-b7e3-4667-84ba-71f5997dfce1.png)
 
+# Off Mesh Link
+![image](https://user-images.githubusercontent.com/99636945/204992158-4a88897e-82c5-41e6-991d-44893d3d0221.png)
+### 설정 방법
+![image](https://user-images.githubusercontent.com/99636945/204992353-d601deb6-93b3-4724-992a-d8ba45c9b6c3.png)
+![image](https://user-images.githubusercontent.com/99636945/204992783-ee1b01d3-7466-40eb-b1e1-686c8e27f851.png)
+![image](https://user-images.githubusercontent.com/99636945/204993221-a6def76e-d3eb-4118-ad9c-ba8e27afcb89.png)
+
+### 장단점
+![image](https://user-images.githubusercontent.com/99636945/204992608-084fe636-24bc-44b2-8527-47fbd8edbd2e.png)
+
+### Navigation Area에 등록된 구역설정
+![image](https://user-images.githubusercontent.com/99636945/204994281-5b80beaa-5917-4c45-93cf-2a7cf37e142b.png)
+![image](https://user-images.githubusercontent.com/99636945/204994333-514facf8-a4f4-412b-9a8a-ee6160c0168a.png)
+![image](https://user-images.githubusercontent.com/99636945/204994641-346b435f-2667-4fc7-a483-7a5a8a42637a.png)
+
+
+
