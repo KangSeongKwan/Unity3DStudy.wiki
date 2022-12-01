@@ -56,4 +56,7 @@
 # 포물선 운동의 원리
 ![image](https://user-images.githubusercontent.com/99636945/205004381-c8280c87-c119-4cd1-ad90-b79de3c2bec2.png)
 
+# NavMeshObstacle
+![image](https://user-images.githubusercontent.com/99636945/205012389-e044be53-2630-4c7e-95ef-dc2652db501e.png)
+![image](https://user-images.githubusercontent.com/99636945/205014062-8b316aec-d2f4-4bce-9da4-2a8d494252e3.png)
 
