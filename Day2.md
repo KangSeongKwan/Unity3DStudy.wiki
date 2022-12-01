@@ -53,5 +53,7 @@
 ![image](https://user-images.githubusercontent.com/99636945/204994641-346b435f-2667-4fc7-a483-7a5a8a42637a.png)
 ![image](https://user-images.githubusercontent.com/99636945/204998858-114fbd75-34b7-44a7-bd4b-f8f4b88d4e3e.png)
 
+# 포물선 운동의 원리
+![image](https://user-images.githubusercontent.com/99636945/205004381-c8280c87-c119-4cd1-ad90-b79de3c2bec2.png)
 
 
