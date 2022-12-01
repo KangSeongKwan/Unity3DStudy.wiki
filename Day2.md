@@ -59,4 +59,5 @@
 # NavMeshObstacle
 ![image](https://user-images.githubusercontent.com/99636945/205012389-e044be53-2630-4c7e-95ef-dc2652db501e.png)
 ![image](https://user-images.githubusercontent.com/99636945/205014062-8b316aec-d2f4-4bce-9da4-2a8d494252e3.png)
+![image](https://user-images.githubusercontent.com/99636945/205014517-eeda47bb-f3c1-4b94-a30e-205f86c1393d.png)
 
