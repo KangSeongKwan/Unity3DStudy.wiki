@@ -45,8 +45,6 @@
 - 한 고리가 안쪽 고리의 회전에 영향을 주고 안쪽 고리는 여러 방향으로 회전하는데, 그 이유는 고리가 종속 관계를 형성하기 때문이다.
 - 이때문에 의도치 않게 두 개 이상의 고리가 겹치면 한 축의 회전각이 소실되는데, 이것을 짐벌락이라고 한다.  
 ![gimbal_lock](https://user-images.githubusercontent.com/99636945/204421935-067b33cf-859a-44c7-9e12-0ab6ce1d3df3.gif)
-- 이를 유니티에서 적용시키면 다음과 같은 짐벌락 현상이 일어난다.  
-![image](https://user-images.githubusercontent.com/99636945/204422874-15fdb5ed-db0f-46ec-822f-299b6c629e67.png)
 
 # Jump의 원리
 ![image](https://user-images.githubusercontent.com/99636945/204234040-eb771253-dd07-4502-8d35-1427604bd8ac.png)
