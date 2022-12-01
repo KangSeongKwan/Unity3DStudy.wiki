@@ -1,1 +1,39 @@
-# Day2 Study
+# Navigation Mesh
+- 게임 월드를 저장하고 경로 탐색을 제공
+![image](https://user-images.githubusercontent.com/99636945/204985125-afa529b5-d117-482c-93a5-c9d0ed637a20.png)
+
+# Navigation View
+### Agents
+![image](https://user-images.githubusercontent.com/99636945/204985674-63d73cd0-867b-4b7a-9885-e0ae2c66944c.png)
+### Areas
+![image](https://user-images.githubusercontent.com/99636945/204985798-58073e6c-4242-42de-9a96-2572f080f9f7.png)
+### Bake
+![image](https://user-images.githubusercontent.com/99636945/204985857-e40d56c7-d6ec-4a2b-b8d2-43b8885f160c.png)
+### Object
+![image](https://user-images.githubusercontent.com/99636945/204985989-0474c5ee-e51b-4e52-84b4-202dd35c3170.png)
+
+# 게임 오브젝트의 Navigation Static 설정 방법
+![image](https://user-images.githubusercontent.com/99636945/204986142-b0bf184f-e1d2-4692-b03a-45fefc7faed6.png)
+
+# Bake 사용
+![image](https://user-images.githubusercontent.com/99636945/204986619-b10d5066-f821-4a21-b269-c40c5bd8f4e1.png)
+### Bake 후 확인사항
+![image](https://user-images.githubusercontent.com/99636945/204986776-d4155aa9-c6de-4db0-b1a6-74afe21b131f.png)
+![image](https://user-images.githubusercontent.com/99636945/204986748-5abe1510-ce16-438c-99f0-85798c3d9f88.png)
+
+# NavMeshAgent
+- Navigation Mesh 데이터 기반으로 캐릭터의 이동을 구현할때 필요
+- Player 오브젝트에 할당하면 된다.
+![image](https://user-images.githubusercontent.com/99636945/204987503-8faa7228-3b4f-4b3f-9a47-1040e87a4634.png)
+- 스크립트에서는 UnityEngine.AI를 using으로 포함해야 한다.
+### SetDestination
+![image](https://user-images.githubusercontent.com/99636945/204989189-fc473622-a2f8-4a3f-9dd1-6899cf03cea3.png)
+![image](https://user-images.githubusercontent.com/99636945/204989782-296e3574-4100-419a-98bd-4b33ea378ba4.png)
+### ResetPath
+![image](https://user-images.githubusercontent.com/99636945/204989617-5bdb2400-0918-4609-acd6-a1cc9b3f36ca.png)
+### 참고(Distance 메소드(Vector3))
+![image](https://user-images.githubusercontent.com/99636945/204989709-289a3f76-ae18-418e-b287-8ca625e774b7.png)
+
+# RayCast
+![image](https://user-images.githubusercontent.com/99636945/204990023-0cc13d96-b7e3-4667-84ba-71f5997dfce1.png)
+
