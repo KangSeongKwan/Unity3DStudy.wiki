@@ -55,3 +55,4 @@
 ### 애니메이션 상태
 ![image](https://user-images.githubusercontent.com/99636945/205226004-ffa9c7d6-ebde-4679-951f-f988c1bb7fb5.png)
 
+# Play()함수를 이용한 Animation 전환
