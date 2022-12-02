@@ -57,3 +57,12 @@
 
 # Play()함수를 이용한 Animation 전환
 ![image](https://user-images.githubusercontent.com/99636945/205227719-e07f849d-324e-4ba0-9da7-db126e1992c0.png)
+
+# 조건을 이용한 상태전이 애니메이션 제어
+![image](https://user-images.githubusercontent.com/99636945/205228028-04e1a53f-a196-43dd-896e-b71e6f069be9.png)
+### 상태 전이 목록
+![image](https://user-images.githubusercontent.com/99636945/205228298-a3142753-1fae-4210-bdbe-7db49ac6228e.png)
+- Conditions List에 조건을 등록하게 될 경우 Has Exit Time의 경우 보통 체크를 해제하고 사용하게 됨
+
+
+
