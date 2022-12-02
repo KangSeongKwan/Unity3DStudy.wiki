@@ -65,6 +65,8 @@
 - Conditions List에 조건을 등록하게 될 경우 Has Exit Time의 경우 보통 체크를 해제하고 사용하게 됨
 ### 상태 전이 시 값 설정
 ![image](https://user-images.githubusercontent.com/99636945/205228995-410e094b-9701-4934-a6b5-5d14def387d0.png)
+### 상태 전이 사용 시 장점
+![image](https://user-images.githubusercontent.com/99636945/205229203-5528325e-5637-4f0d-9657-343ae5bbe0ad.png)
 
 
 
