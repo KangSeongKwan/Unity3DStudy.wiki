@@ -56,3 +56,4 @@
 ![image](https://user-images.githubusercontent.com/99636945/205226004-ffa9c7d6-ebde-4679-951f-f988c1bb7fb5.png)
 
 # Play()함수를 이용한 Animation 전환
+![image](https://user-images.githubusercontent.com/99636945/205227719-e07f849d-324e-4ba0-9da7-db126e1992c0.png)
