@@ -63,6 +63,8 @@
 ### 상태 전이 목록
 ![image](https://user-images.githubusercontent.com/99636945/205228298-a3142753-1fae-4210-bdbe-7db49ac6228e.png)
 - Conditions List에 조건을 등록하게 될 경우 Has Exit Time의 경우 보통 체크를 해제하고 사용하게 됨
+### 상태 전이 시 값 설정
+![image](https://user-images.githubusercontent.com/99636945/205228995-410e094b-9701-4934-a6b5-5d14def387d0.png)
 
 
 
